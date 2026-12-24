@@ -1,7 +1,7 @@
 {
-    "versionCode":  16,
-    "versionName":  "4.8",
-    "apk":  "https://github.com/dosmil2024dh-ops/dosmil2024dh-ops.github.io/releases/download/nebula-4.8/Nebula_v4_8.apk",
-    "sha256":  "017ec80ca4278587db120a0f5084e4242ec77fc1b78e70241c53be30aac9f6ed",
-    "notas":  "Nueva pestana de Ajustes (engrane) con todo en un solo lugar: version, actualizaciones, privacidad, respaldo y mas. La app pesa menos."
+    "versionCode":  18,
+    "versionName":  "4.8.2",
+    "apk":  "https://github.com/dosmil2024dh-ops/dosmil2024dh-ops.github.io/releases/download/nebula-4.8.2/Nebula_v4_8_2.apk",
+    "sha256":  "7eae45510664d1796cde4a591ec3a98568f798a12f3dfdf7ed8220b671f03376",
+    "notas":  "Limpiar musica: ahora se ve claro que audios de WhatsApp estan APARTADOS y te avisa al apartarlos."
 }
